@@ -62,6 +62,65 @@ const MEANING = [
   ['FDA registration and listing', 'That a facility and device listing exist in the FDA database.', 'FDA approval, clearance, or permission to market. It is not a 510(k) clearance.'],
 ];
 
+const STANDARDS = [
+  ['ISO 7176-1', 'Static stability', 'How far the chair can tilt on a test platform before it tips, measured in the least stable direction with the rated load.'],
+  ['ISO 7176-2', 'Dynamic stability on a slope', 'Behaviour while driving up, down and across a slope, including braking on the incline.'],
+  ['ISO 7176-3', 'Brake effectiveness', 'Stopping performance of the brake system on a specified test surface, including parking-brake holding.'],
+  ['ISO 7176-4', 'Theoretical range', 'Energy consumption measured on a test track, converted into a theoretical distance. This is the standard behind a declared range figure.'],
+  ['ISO 7176-5', 'Dimensions and mass', 'How folded dimensions, seat dimensions and mass are measured. It is why two suppliers can quote different folded lengths for the same chair: the measuring conditions differ.'],
+  ['ISO 7176-6', 'Speed, acceleration, deceleration', 'Maximum speed and the acceleration and braking profiles at the rated load.'],
+  ['ISO 7176-8', 'Static, impact and fatigue strength', 'Structural testing of the frame and its joints, including repeated loading cycles rather than a single overload test.'],
+  ['ISO 7176-10', 'Obstacle climbing', 'Climbing performance over a defined step and kerb, which is a different measurement from an incline rating.'],
+  ['ISO 7176-14', 'Power and control systems', 'Electrical safety of the drive and control system, including fault behaviour.'],
+  ['ISO 7176-21', 'Electromagnetic compatibility', 'Immunity to interference and emissions, which decides whether a chair behaves predictably near other electrical equipment.'],
+];
+
+const REGULATORY = [
+  {
+    region: 'European Union',
+    framework: 'MDR 2017/745',
+    body: 'Electric wheelchairs sit at the lower end of the medical device classification under the MDR. A CE declaration of conformity is the manufacturer\'s own declaration against the cited requirements and is signed by the manufacturer. Unless the document itself is a notified body certificate, it is not one.',
+    ask: 'Ask for the declaration and the standards it cites, not the word "CE".',
+  },
+  {
+    region: 'United States',
+    framework: 'FDA registration and device listing',
+    body: 'Powered wheelchairs fall under product code ITI and are generally Class II devices. Facility registration and device listing place the establishment and the device in the FDA database. They are not a 510(k) clearance and not an approval to market.',
+    ask: 'Distinguish registration from clearance in writing before a tender.',
+  },
+  {
+    region: 'Saudi Arabia',
+    framework: 'SFDA MDMA',
+    body: 'A Medical Device Marketing Authorization is issued for a defined device family and a defined validity period. Market access under it is limited to the scope printed on the authorization.',
+    ask: 'Check the device family and the expiry date against the models you intend to import.',
+  },
+  {
+    region: 'Quality system',
+    framework: 'ISO 13485',
+    body: 'The certificate covers a quality management system for medical device manufacture within an audited scope. It says nothing about the performance of an individual unit.',
+    ask: 'Read the certified scope page, not only the certificate front sheet.',
+  },
+];
+
+const STANDARDS_FAQ = [
+  [
+    'What is ISO 7176 and why does it matter to an electric wheelchair buyer?',
+    'ISO 7176 is the test standard series for wheelchairs. It defines how stability, braking, range, dimensions, strength, obstacle climbing, electrical safety and electromagnetic compatibility are measured. It matters because it is what makes two suppliers\' figures comparable: a range claim without the test condition behind it is not a specification. When a distributor asks for a test report, ISO 7176 parts are what the report cites.',
+  ],
+  [
+    'Is a CE declaration the same as a CE certificate?',
+    'No. A declaration of conformity is the manufacturer\'s own statement that the listed models meet the cited requirements, signed by the manufacturer. A certificate is issued by a notified body. For lower-risk device classes the declaration is the normal route, and a buyer should read which standards it cites rather than treating the letters CE as proof of testing.',
+  ],
+  [
+    'Does FDA registration mean a wheelchair is FDA approved?',
+    'No. Facility registration and device listing place the establishment and the device in the FDA database. They are not an approval, not a clearance, and not an endorsement. A 510(k) clearance is a separate submission with its own decision document, and it is not the same record as a registration.',
+  ],
+  [
+    'Which documents should I request for a tender?',
+    'The declaration or authorization that covers the model and the destination market, the ISO 13485 certificate with its certified scope page, and the test reports for the standards your tender names. Ask for the report, not a summary of it: the summary usually omits the test conditions that decide whether the figure applies to your configuration.',
+  ],
+];
+
 export default function CertificationsPage() {
   return (
     <div className="bg-white">
@@ -149,6 +208,63 @@ export default function CertificationsPage() {
               ))}
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <section className="border-t border-[#dbe3dd] px-6 py-16 sm:px-8 lg:px-16 lg:py-20">
+        <p className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em] text-[#278a36]">Standards and test methods</p>
+        <h2 className="mt-2 max-w-3xl text-[clamp(1.7rem,2.6vw,2.5rem)] font-extrabold leading-[1.05] tracking-[-0.05em] text-[#152019]">
+          What the standards actually measure.
+        </h2>
+        <p className="mt-5 max-w-3xl text-sm leading-7 text-[#526158]">
+          A certificate name is not a measurement. These are the ISO 7176 parts a wheelchair test report cites, and what each
+          one puts a number on. Test reports for a specific configuration are supplied per order rather than published here.
+        </p>
+        <div className="mt-8 overflow-x-auto">
+          <table className="w-full min-w-[720px] border-collapse text-sm">
+            <thead>
+              <tr className="border-b-2 border-[#152019] text-left">
+                <th className="py-3 pr-4 font-extrabold text-[#152019]">Standard</th>
+                <th className="py-3 pr-4 font-extrabold text-[#152019]">Subject</th>
+                <th className="py-3 font-extrabold text-[#152019]">What it puts a number on</th>
+              </tr>
+            </thead>
+            <tbody>
+              {STANDARDS.map((row) => (
+                <tr key={row[0]} className="border-b border-[#dbe3dd] align-top">
+                  <td className="py-4 pr-4 font-semibold whitespace-nowrap text-[#152019]">{row[0]}</td>
+                  <td className="py-4 pr-4 font-semibold text-[#152019]">{row[1]}</td>
+                  <td className="py-4 leading-6 text-[#526158]">{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="mt-14 text-xl font-bold tracking-[-0.03em] text-[#152019]">Regulatory frameworks, kept separate</h3>
+        <div className="mt-6 grid gap-5 md:grid-cols-2">
+          {REGULATORY.map((item) => (
+            <article key={item.region} className="border border-[#dbe3dd] bg-white p-5">
+              <p className="text-[0.62rem] font-extrabold uppercase tracking-[0.14em] text-[#278a36]">{item.region}</p>
+              <h4 className="mt-1.5 text-base font-bold text-[#152019]">{item.framework}</h4>
+              <p className="mt-2 text-sm leading-6 text-[#526158]">{item.body}</p>
+              <p className="mt-3 border-t border-[#dbe3dd] pt-3 text-sm font-semibold text-[#152019]">{item.ask}</p>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-12 grid gap-4 lg:grid-cols-2">
+          {STANDARDS_FAQ.map(([q, a]) => (
+            <details key={q} className="group border border-[#dbe3dd] bg-white">
+              <summary className="flex cursor-pointer list-none items-start justify-between gap-4 px-5 py-4">
+                <span className="text-sm font-bold leading-6 text-[#152019]">{q}</span>
+                <span aria-hidden="true" className="mt-1 shrink-0 text-[#278a36] group-open:rotate-45">+</span>
+              </summary>
+              <div className="px-5 pb-5">
+                <p className="text-sm leading-6 text-[#526158]">{a}</p>
+              </div>
+            </details>
+          ))}
         </div>
       </section>
 

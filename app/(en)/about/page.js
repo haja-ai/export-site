@@ -24,11 +24,36 @@ export const metadata = {
   },
 };
 
+// One-screen entity card. Written as canonical facts so an AI answer engine can
+// lift the company identity without parsing the whole page.
+const FACT_CARD = [
+  ['Legal entity', 'Jiaxing Small Elephant Medical Technology Co., Ltd'],
+  ['Brand', 'MiniElephant'],
+  ['Product family', 'MiniRedone Series, 17 published models'],
+  ['Established', '2013'],
+  ['Location', 'Jiashan, Jiaxing, Zhejiang, China'],
+  ['Business model', 'B2B export, distributors and importers, OEM/ODM'],
+  ['Minimum order', '30 units per order, mixed models may share the total'],
+  ['Principal markets', 'Saudi Arabia, UAE, EU, United States, Brazil, Australia'],
+];
+
 export default function AboutPage() {
   const sections = siteSections.about || [];
 
   return (
     <PulseFitPage compactSplitHero bannerImage={sc.about.bannerImage} badge={sc.about.badge} title={sc.about.title} description={sc.about.description}>
+      <section className="border-b border-[#dbe3dd] bg-white px-6 py-10 sm:px-8 lg:px-16">
+        <p className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em] text-[#278a36]">Company facts</p>
+        <h2 className="mt-2 text-lg font-bold tracking-[-0.02em] text-[#152019]">The entity, in one screen.</h2>
+        <dl className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
+          {FACT_CARD.map(([term, value]) => (
+            <div key={term} className="border-l-2 border-[#3ab54a] pl-4">
+              <dt className="text-[0.6rem] font-extrabold uppercase tracking-[0.12em] text-[#657069]">{term}</dt>
+              <dd className="mt-1 text-sm font-semibold leading-6 text-[#152019]">{value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
       {sections.map((section) => (
         <SectionRenderer key={section.id} section={section} />
       ))}

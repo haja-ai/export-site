@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import FaqJsonLd from '@/app/components/FaqJsonLd';
 
 const TITLE = 'Electric Wheelchair Warranty, Spare Parts and Service Terms';
 const DESCRIPTION =
@@ -75,6 +76,7 @@ const FAQ = [
 export default function WarrantyServicePage() {
   return (
     <div className="bg-white">
+      <FaqJsonLd items={FAQ} />
       <section className="border-b border-[#dbe3dd] bg-[#f4f7f4] px-6 py-14 sm:px-8 lg:px-16 lg:py-20">
         <nav className="mb-6 flex items-center gap-2 text-sm text-[#657069]" aria-label="Breadcrumb">
           <Link href="/" className="hover:text-[#278a36]">Home</Link>

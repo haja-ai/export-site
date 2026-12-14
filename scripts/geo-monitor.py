@@ -29,7 +29,10 @@ SITE = "www.semwheelchair.com"
 EDGE_IPS = ["216.198.79.1", "76.76.21.21", "64.29.17.1"]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.dirname(HERE)
+# When copied under the Hermes profile scripts/ directory the repo is not the
+# parent, so resolve it explicitly and fall back to the parent-directory guess.
+_PINNED_REPO = r"C:\Users\Administrator\Desktop\export-site"
+REPO = _PINNED_REPO if os.path.isdir(os.path.join(_PINNED_REPO, "lib")) else os.path.dirname(HERE)
 HISTORY = os.path.join(REPO, "logs", "geo-monitor-history.csv")
 
 GEO_PAGES = [
@@ -281,7 +284,7 @@ def run():
     lines.append("")
     lines.append("## 7. Manual step still required")
     lines.append("")
-    lines.append("Run the citation sampling sheet (references/geo-citation-monitoring.md) in")
+    lines.append("Run the citation sampling sheet (docs/geo-citation-sheet.md) in")
     lines.append("ChatGPT, Perplexity, Gemini and Google AI Overviews, and record whether")
     lines.append("semwheelchair.com is cited, mentioned without a link, or absent.")
     lines.append("")

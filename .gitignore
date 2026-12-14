@@ -60,3 +60,6 @@ next-env.d.ts
 /_refs/
 /_expand/
 /_tmp_seo/
+
+# GEO monitor output (local reports, not published)
+/logs/

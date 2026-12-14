@@ -23,6 +23,7 @@ const staticPages = [
   { url: '/compare', priority: '0.8', changefreq: 'monthly', lastModified: today },
   { url: '/buying-guide', priority: '0.9', changefreq: 'monthly', lastModified: today },
   { url: '/warranty-service', priority: '0.8', changefreq: 'monthly', lastModified: today },
+  { url: '/evidence', priority: '0.8', changefreq: 'monthly', lastModified: today },
   { url: '/certifications', priority: '0.8', changefreq: 'monthly', lastModified: today },
   { url: '/oem-odm', priority: '0.8', changefreq: 'monthly', lastModified: today },
   { url: '/wholesale', priority: '0.8', changefreq: 'monthly', lastModified: today },

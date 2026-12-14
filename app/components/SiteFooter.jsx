@@ -45,6 +45,7 @@ export default function SiteFooter() {
               <li><a href="/compare" className="text-gray-400 hover:text-teal transition-colors">Compare models</a></li>
               <li><a href="/buying-guide" className="text-gray-400 hover:text-teal transition-colors">Buying guide</a></li>
               <li><a href="/warranty-service" className="text-gray-400 hover:text-teal transition-colors">Warranty &amp; service</a></li>
+              <li><a href="/evidence" className="text-gray-400 hover:text-teal transition-colors">Evidence centre</a></li>
               <li><a href="/certifications" className="text-gray-400 hover:text-teal transition-colors">Certifications</a></li>
               <li><a href="/oem-odm" className="text-gray-400 hover:text-teal transition-colors">OEM / ODM</a></li>
               <li><a href="/wholesale" className="text-gray-400 hover:text-teal transition-colors">Wholesale</a></li>

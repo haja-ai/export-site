@@ -107,6 +107,31 @@ export default function HomeRedesign() {
 
       <section className="bg-[#f4f7f4] px-6 py-20 sm:px-8 lg:px-16 lg:py-28"><div className="grid gap-8 lg:grid-cols-2 lg:gap-[8vw]"><div><p className="text-[0.68rem] font-extrabold uppercase tracking-[0.13em] text-[#278a36]">Our product approach</p><h2 className="mt-3 max-w-xl text-[clamp(2.35rem,4vw,4.5rem)] font-extrabold leading-[1.01] tracking-[-0.06em]">Premium comfort is not an added feature.</h2></div><p className="pt-2 text-base leading-8 text-[#657069] lg:pt-7">Choosing a premium electric wheelchair starts with seating, drive controls and everyday interaction. For buyers comparing electric wheel chairs, we review comfort preferences alongside the actual configuration rather than making one-size-fits-all promises.</p></div><div className="mt-12 grid border-t border-[#dbe3dd] sm:grid-cols-3">{[['Comfort', 'Seating and ride experience stay central to product conversations.'], ['Engineering', 'Materials, motors and configurations are presented with clear information.'], ['Partnership', 'Wholesale, private-label and market requirements are reviewed project by project.']].map(([title, copy]) => <article key={title} className="border-b border-[#dbe3dd] py-5 sm:mr-6 sm:border-b-0 sm:border-r sm:pr-6 sm:last:mr-0 sm:last:border-r-0"><b className="text-base">{title}</b><p className="mt-2 text-sm leading-6 text-[#657069]">{copy}</p></article>)}</div></section>
 
+      <section id="specifications-links" className="border-t border-[#dbe3dd] bg-white px-6 py-14 sm:px-8 lg:px-16 lg:py-16">
+        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#dbe3dd] pb-5">
+          <div>
+            <p className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em] text-[#278a36]">Specification and selection</p>
+            <h2 className="mt-2 max-w-2xl text-[clamp(1.5rem,2.4vw,2.2rem)] font-extrabold leading-[1.05] tracking-[-0.05em] text-[#152019]">
+              Every model, one table. Every difference, stated.
+            </h2>
+          </div>
+          <Link href="/contact" className="text-sm font-bold text-[#278a36] hover:underline">Ask which model fits your market →</Link>
+        </div>
+        <div className="grid border-l border-[#dbe3dd] sm:grid-cols-3">
+          {[
+            ['/specifications', 'Specification matrix', 'All 17 models on one table: net weight, load, range, battery, folded and seat dimensions.'],
+            ['/compare', 'Compare models', 'Adjacent models side by side, with the one difference that decides the order.'],
+            ['/buying-guide', 'Buying guide', 'Five use cases, the criteria each one turns on, and eight checks before the first order.'],
+          ].map(([href, label, text]) => (
+            <Link key={href} href={href} className="group border-b border-r border-[#dbe3dd] px-5 py-6 transition-colors hover:bg-[#f8fbf8]">
+              <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#278a36]">{label}</p>
+              <p className="mt-3 text-sm leading-6 text-[#526158]">{text}</p>
+              <span className="mt-4 inline-flex text-sm font-bold text-[#152019] group-hover:text-[#278a36]">Open page <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">→</span></span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
       <SiteLinksStrip
         id="commercial"
         eyebrow="Buying from MiniElephant"

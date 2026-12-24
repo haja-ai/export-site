@@ -230,7 +230,12 @@ export default async function ProductDetailPage({ params }) {
 
           <div className="mt-16 pt-12 border-t border-[#dbe3dd] grid lg:grid-cols-2 gap-12">
             <div>
-              <h2 className="text-xl font-bold text-[#152019] mb-6">Technical Specifications</h2>
+              <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
+                <h2 className="text-xl font-bold text-[#152019]">Technical Specifications</h2>
+                <Link href="/specifications" className="text-xs font-bold text-[#278a36] hover:underline">
+                  Compare all models in the specification matrix →
+                </Link>
+              </div>
               <div className="bg-white border border-[#dbe3dd] overflow-hidden">
                 <table className="w-full text-sm">
                   <tbody>

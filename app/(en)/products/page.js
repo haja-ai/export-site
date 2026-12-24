@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { siteSections } from '@/lib/site-sections';
 import { siteContent as sc } from '@/lib/site-content';
 import PulseFitPage from '@/app/components/PulseFitPage';
@@ -69,6 +70,14 @@ export default function ProductsPage() {
 
   return (
     <PulseFitPage bannerImage={sc.productsPage.bannerImage} badge={sc.productsPage.badge} title="MiniRedone Folding Electric Wheelchairs" description="Compare premium folding electric wheelchairs, also called power wheelchairs or motorized wheelchairs, for your mobility product range. Review each power chair's seating, finish, net weight and folded dimensions before requesting a wholesale or OEM/ODM quotation.">
+      <section className="border-b border-[#dbe3dd] bg-white px-6 py-5 sm:px-8 lg:px-16">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-bold text-[#278a36]">
+          <Link href="/specifications" className="hover:underline">Full specification matrix →</Link>
+          <Link href="/compare" className="hover:underline">Compare models →</Link>
+          <Link href="/buying-guide" className="hover:underline">Buying guide →</Link>
+          <Link href="/warranty-service" className="hover:underline">Warranty and service →</Link>
+        </div>
+      </section>
       {sections.map((section) => (
         <SectionRenderer key={section.id} section={section} />
       ))}

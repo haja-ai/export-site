@@ -52,6 +52,23 @@ const nextConfig = {
     ];
   },
 
+  // Retired news slugs that still sit in the Google index. 301 the equity to
+  // the closest live article instead of serving a 404.
+  async redirects() {
+    return [
+      {
+        source: '/news/electric-wheelchair-frame-materials-comparison-b2b',
+        destination: '/news/magnesium-alloy-wheelchair-frames-advantage',
+        permanent: true,
+      },
+      {
+        source: '/news/electric-wheelchair-consumer-financing-installment-plans-b2b',
+        destination: '/news/electric-wheelchair-payment-risk-escrow-chargebacks-framework-agreements',
+        permanent: true,
+      },
+    ];
+  },
+
   // Generate proper ETags for caching
   generateEtags: true,
 

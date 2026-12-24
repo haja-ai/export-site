@@ -1,4 +1,18 @@
 import Link from 'next/link';
+import FaqJsonLd from '@/app/components/FaqJsonLd';
+
+// Homepage FAQ: the six questions that decide a first order, marked up with
+// FAQPage so an AI answer engine can lift a single question and answer.
+const HOME_FAQ = [
+  ['What is the MOQ for a MiniRedone electric wheelchair order?', 'The minimum order is 30 units per order, and mixed models can share that total in one container. Single-unit buyers are directed to the nearest distributor instead of ordering from the factory.'],
+  ['Which certifications does MiniElephant hold?', 'A Saudi SFDA Medical Device Marketing Authorization (MDMA-2-2026-4108, issued August 2026, valid to August 2029), a CE declaration of conformity, an ISO 13485 quality management certificate and FDA facility registration and device listing information. The FDA record is a registration and a listing, not an approval or a clearance.'],
+  ['How much does a MiniRedone electric wheelchair weigh?', 'Net weight ranges from 42 KG to 50 KG depending on the model. The MiniRedone-II is the lightest at 42 KG; the I, I-Plus and III families are 47 KG, the II-Plus 45 KG, the IV 43 KG and the V 50 KG. Every model carries a 150 KG rated load.'],
+  ['What is the warranty on a MiniElephant electric wheelchair?', 'Five years on the frame and chassis, and three years on the controller, the 16Ah LiFePO4 battery and the dual 350W hub motors. Upholstery, tyres, tubes and brake pads are wear items supplied as spare parts rather than warranty coverage.'],
+  ['Can I order a MiniRedone chair under my own brand?', 'Yes. OEM and ODM projects can change upholstery colour, frame finish, branding, manual language, packaging and the controller response profile inside the approved range. The frame geometry, the 150 KG load rating and the motor and battery rating stay fixed for compliance.'],
+  ['What is the range and battery of a MiniRedone electric wheelchair?', 'Every MiniRedone model uses a 16Ah LiFePO4 battery with a 4-6 hour charge time and a declared range of about 30 KM under the stated test conditions. Real-world range is lower and depends on load, terrain, temperature and battery age.'],
+];
+
+
 import FloatingInquiry from './FloatingInquiry';
 import GuideLinks from './GuideLinks';
 import SiteLinksStrip from './SiteLinksStrip';
@@ -17,6 +31,7 @@ const mapLink = 'https://www.google.com/maps/search/?api=1&query=30.872216%2C120
 export default function HomeRedesign() {
   return (
     <div className="bg-white text-[#152019]">
+      <FaqJsonLd items={HOME_FAQ} />
       <header className="absolute inset-x-0 top-0 z-30 border-b border-white/25 text-white">
         <div className="flex h-[4.875rem] items-center justify-between gap-6 px-6 sm:px-8 lg:px-16">
           <Link href="/" aria-label="MiniElephant home" className="flex shrink-0 items-center">
@@ -67,8 +82,8 @@ export default function HomeRedesign() {
           <h2 className="mt-3 max-w-xl text-[clamp(2.35rem,4vw,4.5rem)] font-extrabold leading-[1.01] tracking-[-0.06em]">Built around the way people really move.</h2>
         </div>
         <div className="pt-2 text-[1.04rem] leading-8 text-[#657069] lg:pt-7">MiniElephant is the electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd. We focus on premium folding mobility products with a calm, comfortable experience and a precise engineering foundation. Every B2B project starts with the actual configuration, the target market and the buyer requirements.
-          <div className="mt-10 grid grid-cols-3 border-t border-[#dbe3dd]">
-            {[['MiniRedone', 'Premium folding electric wheelchair series'], ['Jiaxing', 'Based in Zhejiang Province, China'], ['B2B', 'For distributors, importers and OEM projects']].map(([value, label]) => <div key={value} className="mr-4 border-r border-[#dbe3dd] pt-4 last:mr-0 last:border-r-0"><b className="block text-xl tracking-[-0.04em] text-[#152019]">{value}</b><span className="mt-1 block text-[0.7rem] leading-5">{label}</span></div>)}
+          <div className="mt-10 grid grid-cols-2 gap-y-2 sm:grid-cols-4 border-t border-[#dbe3dd]">
+            {[['2013', 'Company established in Zhejiang, China'], ['17', 'Published electric wheelchair models'], ['100+', 'Employees across production and engineering'], ['30', 'Units minimum order, mixed models allowed']].map(([value, label]) => <div key={value} className="mr-4 border-r border-[#dbe3dd] pt-4 last:mr-0 last:border-r-0"><b className="block text-xl tracking-[-0.04em] text-[#152019]">{value}</b><span className="mt-1 block text-[0.7rem] leading-5">{label}</span></div>)}
           </div>
         </div>
       </section>
@@ -128,6 +143,31 @@ export default function HomeRedesign() {
               <p className="mt-3 text-sm leading-6 text-[#526158]">{text}</p>
               <span className="mt-4 inline-flex text-sm font-bold text-[#152019] group-hover:text-[#278a36]">Open page <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">→</span></span>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section id="buyer-faq" className="border-t border-[#dbe3dd] bg-white px-6 py-20 sm:px-8 lg:px-16 lg:py-24">
+        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#dbe3dd] pb-5">
+          <div>
+            <p className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em] text-[#278a36]">Buyer questions</p>
+            <h2 className="mt-2 max-w-3xl text-[clamp(1.7rem,2.6vw,2.5rem)] font-extrabold leading-[1.05] tracking-[-0.05em] text-[#152019]">
+              The six questions buyers ask before the first order.
+            </h2>
+          </div>
+          <Link href="/faq" className="text-sm font-bold text-[#278a36] hover:underline">All buyer questions →</Link>
+        </div>
+        <div className="mt-8 grid gap-4 lg:grid-cols-2">
+          {HOME_FAQ.map(([q, a]) => (
+            <details key={q} className="group border border-[#dbe3dd] bg-white">
+              <summary className="flex cursor-pointer list-none items-start justify-between gap-4 px-5 py-4">
+                <span className="text-sm font-bold leading-6 text-[#152019]">{q}</span>
+                <span aria-hidden="true" className="mt-1 shrink-0 text-[#278a36] group-open:rotate-45">+</span>
+              </summary>
+              <div className="px-5 pb-5">
+                <p className="text-sm leading-6 text-[#526158]">{a}</p>
+              </div>
+            </details>
           ))}
         </div>
       </section>

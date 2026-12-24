@@ -45,7 +45,16 @@ const productPages = wheelchairs.map((p) => ({
   lastModified: today,
 }));
 
-const newsPages = newsArticles.map((a) => ({
+// Two logistics articles were merged into shipping-importing-electric-wheelchairs-b2b and
+// 301-redirected there; keep them out of the sitemap so Google sees one canonical URL.
+const RETIRED_NEWS_SLUGS = new Set([
+  'electric-wheelchair-export-shipping-logistics-b2b-guide',
+  'folding-electric-wheelchair-b2b-logistics',
+  'electric-wheelchair-frame-materials-comparison-b2b',
+  'electric-wheelchair-consumer-financing-installment-plans-b2b',
+]);
+
+const newsPages = newsArticles.filter((a) => !RETIRED_NEWS_SLUGS.has(a.slug)).map((a) => ({
   url: `/news/${a.slug}`,
   priority: '0.7',
   changefreq: 'monthly',

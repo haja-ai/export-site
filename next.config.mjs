@@ -57,6 +57,16 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/news/electric-wheelchair-export-shipping-logistics-b2b-guide',
+        destination: '/news/shipping-importing-electric-wheelchairs-b2b',
+        permanent: true,
+      },
+      {
+        source: '/news/folding-electric-wheelchair-b2b-logistics',
+        destination: '/news/shipping-importing-electric-wheelchairs-b2b',
+        permanent: true,
+      },
+      {
         source: '/news/electric-wheelchair-frame-materials-comparison-b2b',
         destination: '/news/magnesium-alloy-wheelchair-frames-advantage',
         permanent: true,

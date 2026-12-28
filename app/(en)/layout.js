@@ -36,6 +36,8 @@ export const metadata = {
       'en': 'https://www.semwheelchair.com/',
       'es': 'https://www.semwheelchair.com/es',
       'fr': 'https://www.semwheelchair.com/fr',
+      'de': 'https://www.semwheelchair.com/de',
+      'ar': 'https://www.semwheelchair.com/ar',
       'x-default': 'https://www.semwheelchair.com/',
     },
   },

@@ -29,6 +29,8 @@ const staticPages = [
   { url: '/wholesale', priority: '0.8', changefreq: 'monthly', lastModified: today },
   { url: '/es', priority: '0.7', changefreq: 'monthly', lastModified: today },
   { url: '/fr', priority: '0.7', changefreq: 'monthly', lastModified: today },
+  { url: '/de', priority: '0.7', changefreq: 'monthly', lastModified: today },
+  { url: '/ar', priority: '0.7', changefreq: 'monthly', lastModified: today },
 ];
 
 const solutionPages = SOLUTION_SLUGS.map((slug) => ({

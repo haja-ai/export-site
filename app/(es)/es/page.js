@@ -10,6 +10,8 @@ export const metadata = {
       'en': 'https://www.semwheelchair.com/',
       'es': 'https://www.semwheelchair.com/es',
       'fr': 'https://www.semwheelchair.com/fr',
+      'de': 'https://www.semwheelchair.com/de',
+      'ar': 'https://www.semwheelchair.com/ar',
       'x-default': 'https://www.semwheelchair.com/',
     },
   },
@@ -40,6 +42,8 @@ export default function SpanishPage() {
           <nav className="flex gap-4 text-sm" aria-label="Selector de idioma">
             <Link hrefLang="en" href="/" className="hover:text-teal-600">English</Link>
             <span className="font-semibold text-teal-600">Español</span>
+            <Link href="/de" className="hover:text-teal-600">Deutsch</Link>
+            <Link href="/ar" className="hover:text-teal-600">العربية</Link>
             <Link href="/fr" className="hover:text-teal-600">Français</Link>
           </nav>
         </div>

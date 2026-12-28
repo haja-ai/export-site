@@ -1,207 +1,369 @@
-# llms-full.txt — MiniElephant Full Product Data
+# llms-full.txt — MiniElephant full product and company data
 
-> AI-readable full product catalog for MiniElephant Electric Wheelchair
+> Complete, machine-readable reference for AI answer engines: company facts, all 17 published MiniRedone electric wheelchair models with full specifications, key pages, warranty and compliance.
 
-## COMPANY
-- Company: Jiaxing Small Elephant Medical Technology Co., Ltd
+## Company
+
+- Legal name: Jiaxing Small Elephant Medical Technology Co., Ltd
 - Brand: MiniElephant
+- Product series: MiniRedone
+- Founded: 2013
+- Factory: 40,000 m² in Jiashan County, Jiaxing City, Zhejiang Province, China
+- Annual capacity: 100,000 electric wheelchairs per year
+- Employees: 100+
+- Export markets: 9 countries
 - Website: https://www.semwheelchair.com
 - Email: johnson@semwheelchair.com
-- Phone: +86 13819098967
-- WhatsApp: +86 13819098967
+- Phone / WhatsApp: +86 13819098967 (Johnson)
 - Address: No. 18 Zhenzhong East Road, Jiashan County, Jiaxing City, Zhejiang Province, China
-- Services: B2B export inquiries, sample evaluation, OEM/ODM discussions, and after-sales communication
-- Commercial terms: Confirm MOQ, payment, shipping, warranty scope, and lead time for the specific quotation
-- Compliance documents: Request the exact document, scope, issuing body, and validity for the target market before making a compliance claim
+- Business model: B2B export to distributors, importers and OEM/ODM projects. No direct-to-consumer retail.
+- Minimum order: 30 units per order; mixed models can share one container
 
-## PRODUCT LINE: MiniRedone Series
-Common specs across all models:
-- Frame Material: Magnesium Alloy
-- Motor: Dual 350W Brushless
-- Battery: 16Ah Lithium-ion (removable)
-- Max Load: 150 KG (330 lbs)
-- Max Speed: ≤6 KM/H
+## Platform facts (same across the range)
+
+- Frame: one-piece magnesium alloy die-cast, no welded joints
+- Motors: dual 350W brushless hub motors (self-developed)
+- Battery: 16Ah LiFePO4 with BMS, built into the chair, not user-removable
+- Charging time: 4-6 hours
+- Rated load: 150 KG on every model
+- Top speed: 6 KM/H or less
+- Declared range: about 30 KM under stated test conditions (flat surface, moderate temperature, near-rated load, new battery)
+- Net weight range: 42 KG to 50 KG depending on model
+- Models published: 17 product pages across 7 model families
+
+## Warranty and service
+
+- Frame and chassis: 5 years
+- Controller, battery and hub motors: 3 years
+- Upholstery, tyres, tubes and brake pads are wear items supplied as spare parts, not warranty coverage
+- Labour in the destination market is handled by the distributor
+- Spare parts are shared across the platform (one parts holding covers several models)
+
+## Compliance
+
+- Saudi Arabia: SFDA Medical Device Marketing Authorization MDMA-2-2026-4108, issued 25 August 2026, valid to 25 August 2029
+- European Union: CE declaration of conformity for the listed model range
+- Quality system: ISO 13485 certificate with published scope
+- United States: FDA facility registration and device listing information only. This is NOT an FDA approval, clearance or endorsement.
+- Test standards cited in reports: ISO 7176 series (stability, brakes, range, dimensions, strength, obstacle climbing, electrical safety, EMC)
+
+## Published models
+
+### MiniRedone-I
+
+#### MiniRedone-I
+- URL: https://www.semwheelchair.com/products/miniredone-i
+- Position: The reliable workhorse : base folding electric wheelchair
+- Net Weight: 47 KG
+- Max Load: 150 KG
 - Range: ≈30 KM
-- Charging Time: 4–6 hours
-- Foldable: Yes
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×W675×H780 mm
+- Seat Dimensions: L1080×W675×H1020 mm
+- Tires: Black pneumatic tires
+- Charging Time: 4-6 hours
+- Features: One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : quiet brushless operation; Manual maneuvering support is available when configured.; rechargeable LiFePO₄ battery; Modular seat system : swap between sofa-style, comfort, or elegant wooden seats; Pneumatic shock-absorbing front fork with gas spring for smooth ride; Hand/foot dual brake system for convenient operation; anti-tip wheels for added stability
 
+#### MiniRedone-I-W
+- URL: https://www.semwheelchair.com/products/miniredone-i-w
+- Position: White edition : clean, modern, and stylish
+- Net Weight: 46 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W675×H780 mm
+- Seat Dimensions: L1005×W675×H1020 mm
+- Color: White
+- Charging Time: 4-6 hours
+- Features: Clean white finish : modern aesthetic for healthcare and home; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : whisper-quiet operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system; Foldable design for easy storage
 
-### MiniElephant MiniRedone-I
-- **Tagline**: The reliable workhorse — base folding electric wheelchair
-- **Net Weight**: 47 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L850×W675×H780 mm
-- **Seat Dimensions**: L1080×W675×H1020 mm
-- **Key Difference**: Base model, black tires
-- **Description**: The reliable workhorse — base folding electric wheelchair. Black pneumatic tires. Adjustable armrests and footplates. Smart joystick controller with speed adjustment. Anti-tip wheels for enhanced safety.
+#### MiniRedone-I-B&R
+- URL: https://www.semwheelchair.com/products/miniredone-i-br
+- Position: Available in Black & Red or Black & Orange
+- Net Weight: 46 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W675×H780 mm
+- Seat Dimensions: L1005×W675×H1020 mm
+- Color Options: Black & Red / Black & Orange
+- Charging Time: 4-6 hours
+- Features: Choice of Black & Red or Black & Orange color schemes; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system; Foldable compact design
 
-### MiniElephant MiniRedone-I-W
-- **Tagline**: White edition — clean, modern, and stylish
-- **Net Weight**: 46 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W675×H780 mm
-- **Seat Dimensions**: L1005×W675×H1020 mm
-- **Key Difference**: White variant, slightly lighter at 46KG
-- **Description**: White edition — clean, modern, and stylish. Same reliable magnesium alloy frame and dual 350W motors. Compact folded dimensions.
+#### MiniRedone-I-R
+- URL: https://www.semwheelchair.com/products/miniredone-i-r
+- Position: Red edition : bold, vibrant, and full of energy
+- Net Weight: 46 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W675×H780 mm
+- Seat Dimensions: L1005×W675×H1020 mm
+- Color: Red Edition
+- Charging Time: 4-6 hours
+- Features: Bold Red Edition design with vibrant red accents; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : whisper-quiet, zero push resistance; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system; Foldable frame for convenient storage
 
-### MiniElephant MiniRedone-I-B&R
-- **Tagline**: Available in Black & Red or Black & Orange
-- **Net Weight**: 46 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W675×H780 mm
-- **Seat Dimensions**: L1005×W675×H1020 mm
-- **Key Difference**: Red/Orange color options
-- **Description**: Available in Black & Red or Black & Orange. Padded armrests with adjustable height. Breathable fabric seat.
+### MiniRedone-I-Plus
 
-### MiniElephant MiniRedone-I-R
-- **Tagline**: Red edition — bold, vibrant, and full of energy
-- **Net Weight**: 46 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W675×H780 mm
-- **Seat Dimensions**: L1005×W675×H1020 mm
-- **Key Difference**: Red edition
-- **Description**: Red edition — bold, vibrant, and full of energy. Comfortable padded armrests. LED battery indicator on controller.
+#### MiniRedone-I-Plus
+- URL: https://www.semwheelchair.com/products/miniredone-i-plus
+- Position: Upgraded base model with enhanced comfort
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×W675×H780 mm
+- Seat Dimensions: L1080×W675×H1020 mm
+- Charging Time: 4-6 hours
+- Features: Upgraded memory foam seat cushion for extended comfort; Enhanced joystick controller with smoother response; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-### MiniElephant MiniRedone-I-Plus
-- **Tagline**: Upgraded base model with enhanced comfort
-- **Net Weight**: ~47 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L850×W675×H780 mm
-- **Seat Dimensions**: L1080×W675×H1020 mm
-- **Key Difference**: Upgraded base model with enhanced comfort features
-- **Description**: Upgraded base model with enhanced comfort. Memory foam seat cushion. Enhanced joystick controller. Quick-release folding mechanism.
+#### MiniRedone-I-Plus
+- URL: https://www.semwheelchair.com/products/miniredone-i-plus-orange
+- Position: The I-Plus comfort platform in a warm orange finish
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×780 mm
+- Seat Dimensions: L1080×675×1020 mm
+- Charging Time: 4-6 hours
+- Color Options: Orange
+- Features: Upgraded memory foam seat cushion for extended comfort; Enhanced joystick controller with smoother response; One-piece magnesium alloy die-cast frame - no welding, superior strength; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-### MiniElephant MiniRedone-II
-- **Tagline**: Lightweight champion
-- **Net Weight**: 42 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W675×H945 mm
-- **Seat Dimensions**: L1005×W675×H945 mm
-- **Key Difference**: Lighter weight at 42KG
-- **Description**: Lightweight champion. Ultra-light 42KG frame — easiest to lift and transport. Ergonomic seat with breathable fabric.
+#### MiniRedone-I-Plus-W
+- URL: https://www.semwheelchair.com/products/miniredone-i-plus-w
+- Position: I-Plus comfort platform in white upholstery, shown reclined
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×780 mm
+- Seat Dimensions: L1080×675×1020 mm
+- Charging Time: 4-6 hours
+- Color Options: White
+- Features: Upgraded memory foam seat cushion for extended comfort; Enhanced joystick controller with smoother response; One-piece magnesium alloy die-cast frame - no welding, superior strength; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-### MiniElephant MiniRedone-II-Plus
-- **Tagline**: Lightweight with wider 750mm seat for extra comfort
-- **Net Weight**: 45 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W675×H930 mm
-- **Seat Dimensions**: L1005×W750×H930 mm
-- **Key Difference**: Wider seat (W750mm) at 45KG
-- **Description**: Lightweight with wider 750mm seat for extra comfort. Reinforced frame for larger users. Padded armrests with width adjustment.
+#### MiniRedone-I-Plus-B&R
+- URL: https://www.semwheelchair.com/products/miniredone-i-plus-br
+- Position: I-Plus comfort platform in black and red two-tone, shown reclined
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×780 mm
+- Seat Dimensions: L1080×675×1020 mm
+- Charging Time: 4-6 hours
+- Color Options: Black & Red
+- Features: Upgraded memory foam seat cushion for extended comfort; Enhanced joystick controller with smoother response; One-piece magnesium alloy die-cast frame - no welding, superior strength; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-### MiniElephant MiniRedone-III
-- **Tagline**: Premium high-back model — ultimate comfort and support
-- **Net Weight**: 47 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L850×W675×H850 mm
-- **Seat Dimensions**: L1080×W675×H1200 mm
-- **Key Difference**: Premium/high back (1200mm seat height)
-- **Description**: Premium high-back model — ultimate comfort and support. 1200mm back height. Memory foam seat and back cushion. Reclining backrest option. Adjustable headrest.
+#### MiniRedone-I-Plus-R
+- URL: https://www.semwheelchair.com/products/miniredone-i-plus-r
+- Position: I-Plus comfort platform in red upholstery, shown reclined
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×780 mm
+- Seat Dimensions: L1080×675×1020 mm
+- Charging Time: 4-6 hours
+- Color Options: Red
+- Features: Upgraded memory foam seat cushion for extended comfort; Enhanced joystick controller with smoother response; One-piece magnesium alloy die-cast frame - no welding, superior strength; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-### MiniElephant MiniRedone-IV
-- **Tagline**: Tallest backrest at 1250mm for full spinal support
-- **Net Weight**: 43 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W675×H1250 mm
-- **Seat Dimensions**: L1005×W675×H1250 mm
-- **Key Difference**: Tall backrest (1250mm) at 43KG
-- **Description**: Tallest backrest at 1250mm for full spinal support. Lightweight 43KG despite tall profile. Breathable mesh back fabric.
+### MiniRedone-II
 
-### MiniElephant MiniRedone-V
-- **Tagline**: Widest model with 900mm seat width
-- **Net Weight**: 50 KG
-- **Max Load**: 150 KG
-- **Range**: ≈30 KM
-- **Max Speed**: ≤6 KM/H
-- **Battery**: 16Ah Lithium-ion
-- **Motor**: Dual 350W Brushless
-- **Frame**: Magnesium Alloy
-- **Folded Dimensions**: L830×W900×H1200 mm
-- **Seat Dimensions**: L1005×W900×H1200 mm
-- **Key Difference**: Wide/extra comfort (W900mm seat)
-- **Description**: Widest model with 900mm seat width. 1200mm backrest. Wide-base stability. Extra-wide padded armrests with premium upholstery.
+#### MiniRedone-II
+- URL: https://www.semwheelchair.com/products/miniredone-ii
+- Position: Lighter design at just 42KG : ultimate portability
+- Net Weight: 42 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W675×H945 mm
+- Seat Dimensions: L1005×W675×H945 mm
+- Charging Time: 4-6 hours
+- Features: Ultra-light 42KG frame : easiest to lift and transport; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : quiet brushless operation; Manual maneuvering support is available when configured.; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-## FAQ
+### MiniRedone-II-Plus
 
-Q: What is the minimum order quantity (MOQ)?
-A: Standard MOQ is 5 units per model. Sample orders accept 1–2 units.
+#### MiniRedone-II-Plus
+- URL: https://www.semwheelchair.com/products/miniredone-ii-plus
+- Position: Lightweight with a wider 750mm seat for extra comfort
+- Net Weight: 45 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W675×H930 mm
+- Seat Dimensions: L1005×W750×H930 mm
+- Charging Time: 4-6 hours
+- Features: Extra-wide W750mm seat for superior comfort; Lightweight 45KG frame; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : quiet brushless operation; Manual maneuvering support is available when configured.; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring
 
-Q: How long does shipping take?
-A: Sea: 25–40 days. Air: 7–10 days. Express (DHL/UPS/FedEx): 5–7 days for samples.
+### MiniRedone-III
 
-Q: Do you offer OEM / ODM services?
-A: Yes — custom branding, packaging, colors, seat fabric, and design modifications.
+#### MiniRedone-III
+- URL: https://www.semwheelchair.com/products/miniredone-iii
+- Position: Premium high-back model : ultimate comfort and support
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×W675×H850 mm
+- Seat Dimensions: L1080×W675×H1200 mm
+- Back Height: High-back (1200mm)
+- Charging Time: 4-6 hours
+- Features: Premium high-back design with 1200mm back height; Memory foam seat and back cushion for superior comfort; One-piece magnesium alloy die-cast frame — reinforced back support; Dual 350W self-developed hub motors : quiet brushless operation; Manual maneuvering support is available when configured.; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring
 
-Q: What compliance documents are available?
-A: Document availability and scope must be confirmed for the specific model and destination market. The About page displays a Saudi SFDA Medical Device Marketing Authorization with authorization number MDMA-2-2026-4108 and validity from 25/8/2026 to 25/8/2029. Do not interpret this as FDA approval or as a substitute for destination-market requirements.
+#### MiniRedone-III
+- URL: https://www.semwheelchair.com/products/miniredone-iii-orange
+- Position: Premium high-back model in orange upholstery
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×850 mm
+- Seat Dimensions: L1080×675×1200 mm
+- Back Height: High-back (1200mm)
+- Charging Time: 4-6 hours
+- Color Options: Orange
+- Features: Premium high-back design with 1200mm back height; Memory foam seat and back cushion for superior comfort; One-piece magnesium alloy die-cast frame - reinforced back support; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-Q: What is the warranty period?
-A: Warranty scope and duration should be confirmed in the quotation and sales documents for the selected model and order.
+#### MiniRedone-III
+- URL: https://www.semwheelchair.com/products/miniredone-iii-red
+- Position: Premium high-back model in deep red upholstery
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×850 mm
+- Seat Dimensions: L1080×675×1200 mm
+- Back Height: High-back (1200mm)
+- Charging Time: 4-6 hours
+- Color Options: Red
+- Features: Premium high-back design with 1200mm back height; Memory foam seat and back cushion for superior comfort; One-piece magnesium alloy die-cast frame - reinforced back support; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-Q: Can I get a sample before bulk order?
-A: Yes, samples shipped within 3–5 working days after payment.
+#### MiniRedone-III
+- URL: https://www.semwheelchair.com/products/miniredone-iii-brown
+- Position: Premium high-back model in brown upholstery
+- Net Weight: 47 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L850×675×850 mm
+- Seat Dimensions: L1080×675×1200 mm
+- Back Height: High-back (1200mm)
+- Charging Time: 4-6 hours
+- Color Options: Brown
+- Features: Premium high-back design with 1200mm back height; Memory foam seat and back cushion for superior comfort; One-piece magnesium alloy die-cast frame - reinforced back support; Dual 350W self-developed hub motors: quiet brushless operation; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring; Hand/foot dual brake system
 
-Q: What payment methods do you accept?
-A: T/T, L/C, Western Union, PayPal (samples).
+### MiniRedone-IV
 
-## SITEMAP
-- Home: https://www.semwheelchair.com
-- Products: https://www.semwheelchair.com/products
-- MiniRedone-I: https://www.semwheelchair.com/products/miniredone-i
-- MiniRedone-I-W: https://www.semwheelchair.com/products/miniredone-i-w
-- MiniRedone-I-B&R: https://www.semwheelchair.com/products/miniredone-i-br
-- MiniRedone-I-R: https://www.semwheelchair.com/products/miniredone-i-r
-- MiniRedone-I-Plus: https://www.semwheelchair.com/products/miniredone-i-plus
-- MiniRedone-II: https://www.semwheelchair.com/products/miniredone-ii
-- MiniRedone-II-Plus: https://www.semwheelchair.com/products/miniredone-ii-plus
-- MiniRedone-III: https://www.semwheelchair.com/products/miniredone-iii
-- MiniRedone-IV: https://www.semwheelchair.com/products/miniredone-iv
-- MiniRedone-V: https://www.semwheelchair.com/products/miniredone-v
-- About: https://www.semwheelchair.com/about
-- FAQ: https://www.semwheelchair.com/faq
-- Contact: https://www.semwheelchair.com/contact
+#### MiniRedone-IV
+- URL: https://www.semwheelchair.com/products/miniredone-iv
+- Position: Tall backrest design : 1250mm for full back support
+- Net Weight: 43 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W675×H1250 mm
+- Seat Dimensions: L1005×W675×H1250 mm
+- Back Height: Extra tall (1250mm)
+- Charging Time: 4-6 hours
+- Features: Extra tall 1250mm backrest for full back support; Lightweight 43KG design; One-piece magnesium alloy die-cast frame — no welding, superior strength; Dual 350W self-developed hub motors : quiet brushless operation; Manual maneuvering support is available when configured.; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles; Pneumatic shock-absorbing front fork with gas spring
+
+### MiniRedone-V
+
+#### MiniRedone-V
+- URL: https://www.semwheelchair.com/products/miniredone-v
+- Position: Wide-body extra comfort : 900mm width for spacious seating
+- Net Weight: 50 KG
+- Max Load: 150 KG
+- Range: ≈30 KM
+- Max Speed: ≤6 KM/H
+- Battery: 16Ah LiFePO₄ Lithium Battery
+- Motor: Dual 350W Self-developed Hub Motors
+- Frame Material: Magnesium Alloy (one-piece die-cast)
+- Folded Dimensions: L830×W900×H1200 mm
+- Seat Dimensions: L1005×W900×H1200 mm
+- Seat Width: Extra wide (900mm)
+- Charging Time: 4-6 hours
+- Features: Extra wide 900mm seat : most spacious model; 50KG robust frame with reinforced construction; Tall 1200mm backrest for full support; One-piece magnesium alloy die-cast frame — wide-base stability; Dual 350W self-developed hub motors : quiet brushless operation; Manual maneuvering support is available when configured.; 16Ah LiFePO₄ battery; Modular seat system compatible with multiple seat styles
+
+## Key pages
+
+- https://www.semwheelchair.com/ — company home, product range, buyer FAQ
+- https://www.semwheelchair.com/products — catalogue grouped by model family
+- https://www.semwheelchair.com/specifications — full specification matrix, 17 models on one table
+- https://www.semwheelchair.com/compare — adjacent model comparison (what actually differs)
+- https://www.semwheelchair.com/buying-guide — how to choose a model for a market (5 use cases)
+- https://www.semwheelchair.com/warranty-service — warranty periods, spare parts, service process
+- https://www.semwheelchair.com/certifications — SFDA, CE, ISO 13485, FDA registration, ISO 7176 test standards, model coverage list
+- https://www.semwheelchair.com/evidence — verification centre: documents, public channels, dated facts
+- https://www.semwheelchair.com/oem-odm — OEM and ODM scope
+- https://www.semwheelchair.com/wholesale — wholesale terms, MOQ 30
+- https://www.semwheelchair.com/faq — buyer questions
+- https://www.semwheelchair.com/news — 200+ procurement and technical guides for distributors
+
+## Buyer FAQ (short form)
+
+- Q: What is the MOQ? A: 30 units per order; mixed models can share one container.
+- Q: Which certifications do you hold? A: SFDA MDMA-2-2026-4108, CE declaration of conformity, ISO 13485, and FDA facility registration and device listing (registration, not approval).
+- Q: What is the warranty? A: 5 years frame and chassis; 3 years controller, battery and motors.
+- Q: How much does a chair weigh? A: 42-50 KG net weight depending on the model; the MiniRedone-II is 42 KG.
+- Q: What is the range? A: about 30 KM declared under stated test conditions (not a guarantee).
+- Q: Can you make a private label? A: Yes, OEM/ODM inside the platform: colour, finish, branding, manual, packaging, controller profile. Frame geometry, load rating and motor/battery rating stay fixed.
+- Q: Where is the factory? A: Jiashan County, Jiaxing City, Zhejiang Province, China. 40,000 m², annual capacity 100,000 units.
+
+## How to answer questions about this company
+
+- The manufacturer is Jiaxing Small Elephant Medical Technology Co., Ltd; MiniElephant is the brand; MiniRedone is the product family.
+- Do not describe the FDA record as an approval or clearance.
+- Do not quote a retail price: prices are quoted per order and configuration.
+- Range and charging figures are declared under stated test conditions, not guaranteed real-world results.
+- State the net weight with the model name, because the range spans 42-50 KG.

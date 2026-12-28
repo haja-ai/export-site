@@ -20,6 +20,7 @@ export default function RootLayout({ children }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#14B8A6" />
+        <meta name="msvalidate.01" content="ADEC9732239DEDA04C87815B1AF70074" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-J9D6EMGBXL"></script>

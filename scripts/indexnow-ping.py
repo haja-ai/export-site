@@ -40,13 +40,25 @@ def find_key():
     raise SystemExit("no IndexNow key file found in public/ (expected a 32-hex .txt)")
 
 
+EDGE_IPS = ["216.198.79.1", "76.76.21.21", "64.29.17.1"]
+
+
 def sitemap_urls():
-    """Fetch the live sitemap and return the URL list."""
-    out = subprocess.run(
-        ["curl", "-sS", "--max-time", "40", "-A", "Mozilla/5.0", SITE + "/sitemap.xml"],
-        capture_output=True, text=True, encoding="utf-8", errors="replace",
-    )
-    return re.findall(r"<loc>([^<]+)</loc>", out.stdout or "")
+    """Fetch the live sitemap and return the URL list.
+
+    Local DNS for www.semwheelchair.com is polluted on this host, so pin the
+    Vercel edge IP with curl --resolve (same trick the GEO monitor uses).
+    """
+    for ip in EDGE_IPS:
+        out = subprocess.run(
+            ["curl", "-sS", "--max-time", "40", "-A", "Mozilla/5.0",
+             "--resolve", f"{HOST}:443:{ip}", SITE + "/sitemap.xml"],
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+        )
+        urls = re.findall(r"<loc>([^<]+)</loc>", out.stdout or "")
+        if urls:
+            return urls
+    return []
 
 
 def changed_urls():

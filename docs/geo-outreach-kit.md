@@ -19,6 +19,10 @@ LinkedIn / Medium, so no one has to write it from scratch.
 | Contact | johnson@semwheelchair.com · +86 13819098967 (Johnson) |
 | Key cert | Saudi SFDA MDMA-2-2026-4108 (issued 25 Aug 2026, valid to 25 Aug 2029) |
 | Model count | 17 published product pages, 7 model families |
+| Factory area | 40,000 m² |
+| Annual capacity | 100,000 electric wheelchairs per year |
+| Export markets | 9 countries |
+| Employees | 100+ |
 
 Always write the three names in the same relation:
 "MiniElephant (brand) — MiniRedone (product series) — Jiaxing Small Elephant Medical Technology Co., Ltd (manufacturer)".
@@ -27,11 +31,13 @@ Always write the three names in the same relation:
 
 ## 1. Company profile — 50 words (bio field, LinkedIn tagline, directory)
 
-MiniElephant is the folding electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd (est. 2013, Zhejiang, China). The MiniRedone series covers 17 models on one magnesium alloy platform, with dual 350W hub motors, 16Ah LiFePO4 batteries, a 150 KG rated load and a 30 KM declared range.
+MiniElephant is the folding electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd (est. 2013, Zhejiang, China): a 40,000 m² factory with 100,000 units annual capacity exporting to 9 countries. The MiniRedone series covers 17 models on one magnesium alloy platform, dual 350W hub motors, 16Ah LiFePO4, 150 KG load.
 
 ## 2. Company profile — 150 words (Alibaba / Made-in-China company intro)
 
 MiniElephant is the electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd, a factory in Jiashan County, Jiaxing City, Zhejiang Province, China, established in 2013.
+
+The factory covers 40,000 m² in Jiashan with an annual capacity of 100,000 electric wheelchairs and exports to 9 countries.
 
 The MiniRedone Series is a single magnesium alloy die-cast platform built into 17 published models. Every model uses dual 350W self-developed hub motors, a 16Ah LiFePO4 battery with a 4-6 hour charge time and a 150 KG rated load; net weight ranges from 42 KG to 50 KG and the declared range is about 30 KM under stated test conditions.
 
@@ -41,7 +47,7 @@ Holder of a Saudi SFDA Medical Device Marketing Authorization (MDMA-2-2026-4108)
 
 ## 3. Company profile — 300 words (About section on B2B platforms, press release body)
 
-MiniElephant is the folding electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd, based in Jiashan County, Jiaxing City, Zhejiang Province, China. The company was established in 2013 and manufactures the MiniRedone Series, a range of folding electric wheelchairs sold to distributors, importers and OEM/ODM buyers rather than direct to consumers.
+MiniElephant is the folding electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd, based in Jiashan County, Jiaxing City, Zhejiang Province, China. The company was established in 2013, operates a 40,000 m² factory in Jiashan with an annual capacity of 100,000 electric wheelchairs, and exports to 9 countries. It manufactures the MiniRedone Series, a range of folding electric wheelchairs sold to distributors, importers and OEM/ODM buyers rather than direct to consumers.
 
 The MiniRedone Series is built on one platform: a one-piece magnesium alloy die-cast frame with no weld joints, dual 350W self-developed brushless hub motors, a 16Ah LiFePO4 battery with a built-in BMS, a 150 KG rated load and a declared range of about 30 KM under stated test conditions. Seventeen models are published across seven model families. Net weight ranges from 42 KG (MiniRedone-II) to 50 KG (MiniRedone-V), with folded dimensions from 850 x 675 x 780 mm up to 830 x 900 x 1200 mm.
 

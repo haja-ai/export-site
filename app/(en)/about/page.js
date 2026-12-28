@@ -35,6 +35,9 @@ const FACT_CARD = [
   ['Business model', 'B2B export, distributors and importers, OEM/ODM'],
   ['Minimum order', '30 units per order, mixed models may share the total'],
   ['Principal markets', 'Saudi Arabia, UAE, EU, United States, Brazil, Australia'],
+  ['Factory area', '40,000 m² in Jiashan, Jiaxing, Zhejiang'],
+  ['Annual capacity', '100,000 electric wheelchairs per year'],
+  ['Export markets', '9 countries served'],
 ];
 
 export default function AboutPage() {

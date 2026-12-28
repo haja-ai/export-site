@@ -83,7 +83,7 @@ export default function HomeRedesign() {
         </div>
         <div className="pt-2 text-[1.04rem] leading-8 text-[#657069] lg:pt-7">MiniElephant is the electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd. We focus on premium folding mobility products with a calm, comfortable experience and a precise engineering foundation. Every B2B project starts with the actual configuration, the target market and the buyer requirements.
           <div className="mt-10 grid grid-cols-2 gap-y-2 sm:grid-cols-4 border-t border-[#dbe3dd]">
-            {[['2013', 'Company established in Zhejiang, China'], ['17', 'Published electric wheelchair models'], ['100+', 'Employees across production and engineering'], ['30', 'Units minimum order, mixed models allowed']].map(([value, label]) => <div key={value} className="mr-4 border-r border-[#dbe3dd] pt-4 last:mr-0 last:border-r-0"><b className="block text-xl tracking-[-0.04em] text-[#152019]">{value}</b><span className="mt-1 block text-[0.7rem] leading-5">{label}</span></div>)}
+            {[['2013', 'Established in Zhejiang, China'], ['40,000 m²', 'Factory floor area in Jiashan'], ['100,000', 'Electric wheelchair capacity per year'], ['9', 'Export markets served']].map(([value, label]) => <div key={value} className="mr-4 border-r border-[#dbe3dd] pt-4 last:mr-0 last:border-r-0"><b className="block text-xl tracking-[-0.04em] text-[#152019]">{value}</b><span className="mt-1 block text-[0.7rem] leading-5">{label}</span></div>)}
           </div>
         </div>
       </section>

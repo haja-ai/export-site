@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { wheelchairs } from '@/lib/products';
 import FaqJsonLd from '@/app/components/FaqJsonLd';
 
 const TITLE = 'Electric Wheelchair Certifications and Compliance Files';
@@ -121,6 +122,10 @@ const STANDARDS_FAQ = [
     'The declaration or authorization that covers the model and the destination market, the ISO 13485 certificate with its certified scope page, and the test reports for the standards your tender names. Ask for the report, not a summary of it: the summary usually omits the test conditions that decide whether the figure applies to your configuration.',
   ],
 ];
+
+// Model coverage list: the 17 published electric wheelchair models that sit inside
+// the MiniRedone platform described in the declarations above.
+const COVERED = wheelchairs.map((p) => ({ slug: p.slug, name: p.name, color: p.specs.find((s) => s.label === 'Color Options')?.value }));
 
 export default function CertificationsPage() {
   return (
@@ -268,6 +273,28 @@ export default function CertificationsPage() {
             </details>
           ))}
         </div>
+      </section>
+
+      <section className="border-t border-[#dbe3dd] px-6 py-16 sm:px-8 lg:px-16 lg:py-20">
+        <p className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em] text-[#278a36]">Model coverage</p>
+        <h2 className="mt-2 max-w-3xl text-[clamp(1.7rem,2.6vw,2.5rem)] font-extrabold leading-[1.05] tracking-[-0.05em] text-[#152019]">
+          Which models the file covers: all 17 published MiniRedone models.
+        </h2>
+        <p className="mt-5 max-w-3xl text-sm leading-7 text-[#526158]">
+          The declarations and certificates published above cover the MiniRedone electric wheelchair platform as listed here.
+          A signed copy for a specific configuration, including a private-label change, is issued with the quotation.
+        </p>
+        <ul className="mt-8 grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+          {COVERED.map((m) => (
+            <li key={m.slug} className="border-b border-[#dbe3dd] py-2.5 text-sm">
+              <Link href={`/products/${m.slug}`} className="font-semibold text-[#152019] hover:text-[#278a36]">{m.name}</Link>
+              {m.color ? <span className="ml-2 text-xs font-bold uppercase tracking-[0.08em] text-[#657069]">{m.color}</span> : null}
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-sm text-[#526158]">
+          Need the signed document for a tender? <Link href="/contact" className="font-semibold text-[#278a36] hover:underline">Send the model and destination market</Link> and we reply with the file that exists for that configuration.
+        </p>
       </section>
 
       <section className="border-t border-[#dbe3dd] bg-[#f4f7f4] px-6 py-16 sm:px-8 lg:px-16 lg:py-20">

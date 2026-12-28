@@ -60,6 +60,7 @@ const LAYERS = [
 
 const TIMELINE = [
   ['2013', 'Company established in Jiashan, Jiaxing, Zhejiang, as a medical technology manufacturer.'],
+  ['Ongoing', '40,000 m² factory floor in Jiashan, annual capacity 100,000 electric wheelchairs, exports to 9 countries.'],
   ['Ongoing', 'MiniRedone platform developed in-house: one-piece magnesium alloy die-cast frame, self-developed hub motors, modular seat system.'],
   ['25 Aug 2026', 'SFDA Medical Device Marketing Authorization MDMA-2-2026-4108 issued for the device family, valid to 25 August 2029.'],
   ['2026', 'MiniElephant exhibited the MiniRedone range at REHACARE in Düsseldorf, Germany.'],

@@ -50,6 +50,11 @@ Five questions separate a specification from a sales claim:
 
 Every published MiniRedone model answers these on one page. The full specification matrix, with net weight, load rating, declared range, battery, folded dimensions and seat dimensions for all 17 models, is at https://www.semwheelchair.com/specifications.
 
+**About the company**
+
+MiniElephant is the folding electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd, founded in 2013. The factory covers 40,000 m² in Jiashan, Zhejiang, with an annual capacity of 100,000 electric wheelchairs, exporting to 9 countries. The MiniRedone series covers 17 models on one magnesium alloy platform, with dual 350W hub motors, 16Ah LiFePO4 batteries, a 150 KG rated load and a 30 KM declared range.
+
+
 ---
 
 ## Article 2 — What a B2B Buyer Should Verify Before Importing Electric Wheelchairs from China
@@ -109,3 +114,8 @@ A supplier can say anything. A buyer should look for three layers of evidence:
 A manufacturer worth importing from publishes its documents rather than describing them.
 
 Every document MiniElephant currently holds is published at https://www.semwheelchair.com/certifications, and the company's verification centre is at https://www.semwheelchair.com/evidence. Specifications for the full MiniRedone range are at https://www.semwheelchair.com/specifications.
+
+**About the company**
+
+MiniElephant is the folding electric wheelchair brand of Jiaxing Small Elephant Medical Technology Co., Ltd, founded in 2013. The factory covers 40,000 m² in Jiashan, Zhejiang, with an annual capacity of 100,000 electric wheelchairs, exporting to 9 countries. The MiniRedone series covers 17 models on one magnesium alloy platform, with dual 350W hub motors, 16Ah LiFePO4 batteries, a 150 KG rated load and a 30 KM declared range.
+

@@ -57,6 +57,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/products/miniredone-iii-black',
+        destination: '/products/miniredone-iii',
+        permanent: true,
+      },
+      {
         source: '/news/electric-wheelchair-export-shipping-logistics-b2b-guide',
         destination: '/news/shipping-importing-electric-wheelchairs-b2b',
         permanent: true,
